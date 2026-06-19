@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 Hello, I'm Darshan<br><br>Welcome to my GitHub profile!<br><br>I'm a passionate learner who loves technology, coding, and solving real-world problems.  <br>I enjoy experimenting with new ideas and turning concepts into projects.<br><br>## 🛠️ Tech Interests<br>- Programming Languages<br>- Web Development<br>- Software Engineering<br>- AI & Emerging Technologies<br><br>## 📈 Currently:<br>🌱 Learning  <br>🔨 Building projects  <br>📖 Improving problem-solving skills  <br><br>## Connect with me:<br>⭐ Check out my repositories and feel free to explore!
+# 👋 Hello, I'm Darshan R<br><br>Welcome to my GitHub profile!<br><br>I'm a passionate learner who loves technology, coding, and solving real-world problems.  <br>I enjoy experimenting with new ideas and turning concepts into projects.<br><br>## 🛠️ Tech Interests<br>- Programming Languages<br>- Web Development<br>- Software Engineering<br>- AI & Emerging Technologies<br><br>## 📈 Currently:<br>🌱 Learning  <br>🔨 Building projects  <br>📖 Improving problem-solving skills  <br><br>## Connect with me:<br>⭐ Check out my repositories and feel free to explore!
 
 
 ## 🌐 Socials:
